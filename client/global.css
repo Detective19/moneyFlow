@@ -1,0 +1,164 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * FlowMoney Color System
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+  */
+  :root {
+    /* FlowMoney Premium Color Palette */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 9%;
+
+    --card: 0 0% 98%;
+    --card-foreground: 0 0% 9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 9%;
+
+    --primary: 154 51% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 47%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 98%;
+    --muted-foreground: 0 0% 47%;
+
+    --accent: 154 51% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 95%;
+    --input: 0 0% 98%;
+    --ring: 154 51% 42%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 0 0% 20%;
+    --sidebar-primary: 154 51% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 95%;
+    --sidebar-accent-foreground: 0 0% 9%;
+    --sidebar-border: 0 0% 91%;
+    --sidebar-ring: 154 51% 42%;
+  }
+
+  .dark {
+    --background: 0 0% 9%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 14%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 9%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 154 51% 42%;
+    --primary-foreground: 0 0% 9%;
+
+    --secondary: 0 0% 60%;
+    --secondary-foreground: 0 0% 9%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 154 51% 42%;
+    --accent-foreground: 0 0% 9%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 14%;
+    --ring: 154 51% 42%;
+    --sidebar-background: 0 0% 9%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 154 51% 42%;
+    --sidebar-primary-foreground: 0 0% 9%;
+    --sidebar-accent: 0 0% 20%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 154 51% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+
+  h1 {
+    @apply text-3xl font-700 tracking-tight;
+  }
+
+  h2 {
+    @apply text-2xl font-700 tracking-tight;
+  }
+
+  h3 {
+    @apply text-xl font-600 tracking-tight;
+  }
+
+  h4 {
+    @apply text-lg font-600;
+  }
+
+  p, span {
+    @apply font-400 leading-relaxed;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
+
+@layer components {
+  .font-inter {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  .font-700 {
+    font-weight: 700;
+  }
+
+  .font-600 {
+    font-weight: 600;
+  }
+
+  .font-500 {
+    font-weight: 500;
+  }
+
+  .font-400 {
+    font-weight: 400;
+  }
+
+  .font-300 {
+    font-weight: 300;
+  }
+
+  /* Premium card shadow for subtle depth */
+  .shadow-premium {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+}
